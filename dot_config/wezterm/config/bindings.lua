@@ -81,9 +81,8 @@ local keys = {
 
    -- window --
    -- window: spawn windows
-   { key = 'n',          mods = mod.SUPER,     action = act.SpawnWindow },
-
-   -- window: quit
+   { key = 'n',          mods = mod.SUPER,     action = act.SpawnWindow },ppppppppooooooooooooooo
+   { key = 'h',          mods = mod.SUPER,     action = wezterm.action.HideApplication },
    { key = 'q',          mods = mod.SUPER,     action = wezterm.action.QuitApplication },
 
    -- window: zoom window
